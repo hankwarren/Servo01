@@ -1,7 +1,7 @@
 import time
 from gpiozero import DigitalOutputDevice, DigitalInputDevice
 
-SIG_PIN = 5:w
+SIG_PIN = 5
 
 def get_distance_cm():
     # 1. Send a 10-microsecond trigger pulse
