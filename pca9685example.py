@@ -13,15 +13,18 @@ try:
     while True:
         # Move to 0 degrees
         kit.servo[0].angle = 0
-        time.sleep(1)
+        kit.servo[1].angle = 0
+        time.sleep(2)
 
         # Move to 90 degrees (center)
         kit.servo[0].angle = 90
-        time.sleep(1)
+        kit.servo[1].angle = 90
+        time.sleep(2)
 
         # Move to 180 degrees
         kit.servo[0].angle = 180
-        time.sleep(1)
+        kit.servo[1].angle = 180
+        time.sleep(2)
 
 except KeyboardInterrupt:
     # Relax the servo when exiting the script
