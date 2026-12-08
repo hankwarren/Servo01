@@ -1,3 +1,5 @@
+# for the Grove Ultrasonic Ranger (https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/)
+
 import time
 import gpiozero as GPIO
 
